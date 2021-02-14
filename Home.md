@@ -8,9 +8,9 @@ Näyttötehtävä toimieksianto GitHubissa [>>>linkki](https://github.com/MikaVa
 
 ## Tehtävässä käytetyt virtuaalikoneet
 
-| Nimi | Käyttäjätunnus | Salasana | IP.osoite | Palvelut |
-|---|---|---|---|---| 
-ADTurva |
+| Nimi | Käyttäjätunnus | Salasana | Palvelut |
+|---|---|---|---|
+ADTurva | marko.hietapohja.adm | Q2werty | AD, DNS, DHCP
 OPNSense palomuuri | 
-NGINX_CentOS8 |
+NGINX_CentOS8 | User / root | Q2werty | Web Server
 TurvaTA |
