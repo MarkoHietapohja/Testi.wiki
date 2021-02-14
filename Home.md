@@ -12,5 +12,5 @@ Näyttötehtävä toimieksianto GitHubissa [>>>linkki](https://github.com/MikaVa
 |---|---|---|---|
 ADTurva | marko.hietapohja.adm | Q2werty | AD, DNS, DHCP
 OPNSense palomuuri | 
-NGINX_CentOS8 | User / root | Q2werty | Web Server
-TurvaTA |
+NGINX_CentOS8 | User / root | Q2werty | Web-palvelin
+TurvaTA | 
